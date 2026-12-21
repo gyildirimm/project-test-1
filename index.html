@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Todos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Todos</h1>
+    <form id="todo-form" class="todo-form" novalidate>
+      <label for="todo-input" class="visually-hidden">New todo</label>
+      <input id="todo-input" type="text" placeholder="What needs to be done?" autocomplete="off">
+      <button type="submit">Add</button>
+    </form>
+    <p id="counter" class="counter" aria-live="polite"></p>
+    <p id="empty" class="empty" hidden>No todos yet. Add one above.</p>
+    <ul id="todo-list" class="todo-list"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
