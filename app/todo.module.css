@@ -1,0 +1,42 @@
+.container { max-width: 640px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.heading { margin: 0 0 1rem; font-size: 1.75rem; }
+
+.picker { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; }
+.dayTitle { margin: 0 0 .75rem; font-size: 1.15rem; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.badge { background: var(--accent); color: var(--accent-text); font-size: .75rem; padding: .1rem .5rem; border-radius: 999px; }
+.pickerControls { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .75rem; }
+.dateLabel { margin-left: auto; }
+.dateLabel input { padding: .4rem .5rem; border: 1px solid var(--border); border-radius: 8px; }
+
+.week { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: .25rem; }
+.weekDay { width: 100%; display: flex; flex-direction: column; align-items: center; padding: .4rem 0; background: transparent; border: 1px solid transparent; }
+.weekDay span { font-size: .75rem; color: var(--muted); }
+.weekDay[data-today="true"] { border-color: var(--accent); }
+.weekDay[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); }
+.weekDay[aria-pressed="true"] span { color: var(--accent-text); }
+
+.weekDay[aria-pressed="true"]:hover { background: var(--accent); }
+.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+.primary:hover:not(:disabled) { background: #1b42ad; }
+.danger { color: var(--danger); }
+
+.addForm, .editForm { display: flex; gap: .5rem; flex: 1; }
+.addForm { margin-bottom: .5rem; }
+.textInput { flex: 1; min-width: 0; padding: .5rem .7rem; border: 1px solid var(--border); border-radius: 8px; }
+.textInput[aria-invalid="true"] { border-color: var(--danger); }
+.error { color: var(--danger); margin: 0 0 .5rem; }
+
+.list { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .5rem; }
+.item { display: flex; align-items: center; gap: .5rem; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: .6rem .75rem; }
+.check { flex: 1; display: flex; align-items: center; gap: .6rem; min-width: 0; cursor: pointer; }
+.check input { width: 1.1rem; height: 1.1rem; flex: none; }
+.check span { overflow-wrap: anywhere; }
+.done { text-decoration: line-through; color: var(--muted); }
+.empty { color: var(--muted); text-align: center; margin-top: 2rem; }
+
+@media (max-width: 480px) {
+  .dateLabel { margin-left: 0; width: 100%; }
+  .dateLabel input { width: 100%; }
+  .item, .editForm { flex-wrap: wrap; }
+  .check { flex-basis: 100%; }
+}
